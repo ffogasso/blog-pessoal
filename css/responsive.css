@@ -1,0 +1,92 @@
+@media (max-width: 64rem) {
+    .header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .site-nav {
+        width: 100%;
+    }
+    .card, .resume-grid > section, .recipe-main > section {
+        padding: var(--space-3);
+    }
+}
+
+@media (max-width: 48rem) {
+    .container {
+        width: calc(100% - 2rem);
+    }
+    main {
+        padding-block: var(--space-4) var(--space-5);
+    }
+    h1 {
+        letter-spacing: -.03em;
+    }
+    .site-nav {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: .3rem;
+    }
+    .site-nav a {
+        padding-inline: .4rem;
+        font-size: .85rem;
+        text-align: center;
+    }
+    .posts-grid, .recipes-grid, .resume-grid, .photo-grid, .projects {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .resume-grid > .education {
+        grid-column: auto;
+    }
+    .profile-heading {
+        align-items: flex-start;
+        flex-direction: column-reverse;
+    }
+    .profile-photo {
+        width: 6rem;
+        height: 6rem;
+    }
+    .intro {
+        padding-block: var(--space-3);
+    }
+    th, td {
+        padding: .75rem;
+    }
+    table {
+        min-width: 36rem;
+    }
+    .recipes-grid {
+        padding-left: 1.25rem;
+    }
+    fieldset {
+        padding: var(--space-2);
+    }
+}
+
+@media print {
+    .site-header, .site-footer, .skip-link, #retry {
+        display: none;
+    }
+    body {
+        background: white;
+        color: black;
+    }
+    .container {
+        width: 100%;
+    }
+    main {
+        padding: 0;
+    }
+    .resume-grid {
+        display: block;
+    }
+    .resume-grid > section {
+        margin-top: 1rem;
+        break-inside: avoid;
+    }
+    .table-scroll {
+        overflow: visible;
+    }
+    table {
+        min-width: 0;
+    }
+}

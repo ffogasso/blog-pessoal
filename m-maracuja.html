@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mousse de Maracujá | Blog do Filipe</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <link rel="stylesheet" href="css/interactivity.css">
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <p class="brand">Blog do Filipe</p>
+                <nav class="site-nav" aria-label="Navegação principal">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">Sobre Mim</a>
+                    <a href="curriculum.html">Currículo</a>
+                    <a href="portfolio.html">Portfólio</a>
+                    <a href="receitas.html">Receitas Favoritas</a>
+                    <a href="contact.html">Contato</a>
+                </nav>
+            </div>
+            <div class="container preference-tools" data-preferences hidden>
+                <div class="preference-tools-group" role="group" aria-label="Tema da página">
+                    <button type="button" id="theme-toggle" aria-pressed="false">Tema: claro</button>
+                </div>
+                <div class="preference-tools-group" role="group" aria-label="Tamanho da fonte">
+                    <span class="preference-label">Leitura</span>
+                    <button type="button" id="font-decrease" aria-label="Diminuir tamanho da fonte">A−</button>
+                    <button type="button" id="font-reset" aria-label="Restaurar tamanho original da fonte">A</button>
+                    <button type="button" id="font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
+                    <span id="font-current" class="font-current">Fonte: 100%</span>
+                </div>
+                <p id="preferences-status" class="visually-hidden" role="status" aria-live="polite"></p>
+            </div>
+        </header>
+        <main id="conteudo" class="container recipe-main">
+            <h1>Mousse de Maracujá</h1>
+            <i>WebLab - 2026/2</i>
+            <p>Uma sobremesa deliciosa e <mark>fácil</mark> de fazer.</p>
+            <section class="photo-grid" aria-labelledby="fotos-mousse">
+                <h2 id="fotos-mousse">Imagens da mousse de maracujá</h2>
+                <figure>
+                    <img src="assets/receitas/mousse.jpg" alt="Mousse de maracujá pronta para servir" width="480" loading="lazy">
+                </figure>
+                <figure>
+                    <img src="assets/receitas/mousse-tacas.jpg" alt="Taças de mousse de maracujá com cobertura de polpa e sementes" width="480" loading="lazy">
+                </figure>
+            </section>
+            <section aria-labelledby="ingredientes-mousse">
+                <h2 id="ingredientes-mousse">Ingredientes</h2>
+                <ul>
+                    <li>1 lata de leite condensado</li>
+                    <li>1 lata de creme de leite</li>
+                    <li>1 lata de suco concentrado de maracujá (use a lata de leite condensado como medida)</li>
+                    <li>Até 1/2 xícara de água, se necessário</li>
+                </ul>
+            </section>
+            <section aria-labelledby="preparo-mousse">
+                <h2 id="preparo-mousse">Modo de preparo</h2>
+                <ol>
+                    <li>Em um liquidificador, bata o leite condensado, o creme de leite e o suco de maracujá até obter uma mistura homogênea.</li>
+                    <li>Se estiver muito densa, adicione mais água e bata por mais <strong>alguns segundos.</strong></li>
+                    <li>Despeje a mousse em taças individuais e leve à geladeira por cerca de 4 horas ou até que esteja firme.</li>
+                    <li>Sirva gelado e bom apetite!</li>
+                </ol>
+            </section>
+            <q>Receita muito boa, eu recomendo.</q>
+            <br>
+            -
+            <cite>Prof. Pablo Leon Rodrigues</cite>
+        </main>
+        <footer class="site-footer">
+            <div class="container">
+                <p>Blog pessoal de Filipe Fogasso Torella — WebLab</p>
+            </div>
+        </footer>
+    </body>
+</html>

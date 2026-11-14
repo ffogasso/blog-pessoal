@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfólio | Blog do Filipe</title>
+        <script src="js/portfolio.js" defer></script>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/portfolio.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <link rel="stylesheet" href="css/interactivity.css">
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <p class="brand">Blog do Filipe</p>
+                <nav class="site-nav" aria-label="Navegação principal">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">Sobre Mim</a>
+                    <a href="curriculum.html">Currículo</a>
+                    <a href="portfolio.html" aria-current="page">Portfólio</a>
+                    <a href="receitas.html">Receitas Favoritas</a>
+                    <a href="contact.html">Contato</a>
+                </nav>
+            </div>
+            <div class="container preference-tools" data-preferences hidden>
+                <div class="preference-tools-group" role="group" aria-label="Tema da página">
+                    <button type="button" id="theme-toggle" aria-pressed="false">Tema: claro</button>
+                </div>
+                <div class="preference-tools-group" role="group" aria-label="Tamanho da fonte">
+                    <span class="preference-label">Leitura</span>
+                    <button type="button" id="font-decrease" aria-label="Diminuir tamanho da fonte">A−</button>
+                    <button type="button" id="font-reset" aria-label="Restaurar tamanho original da fonte">A</button>
+                    <button type="button" id="font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
+                    <span id="font-current" class="font-current">Fonte: 100%</span>
+                </div>
+                <p id="preferences-status" class="visually-hidden" role="status" aria-live="polite"></p>
+            </div>
+        </header>
+        <main id="conteudo" class="container portfolio-main">
+            <section class="intro" aria-labelledby="titulo">
+                <p class="eyebrow">Filipe Fogasso Torella · @ffogasso</p>
+                <h1 id="titulo">Portfólio de projetos</h1>
+                <p>Estudante de Ciência da Computação na UPF. Este espaço reúne meus repositórios públicos no GitHub e acompanha minha trajetória de aprendizado em desenvolvimento.</p>
+                <a class="button" href="https://github.com/ffogasso">Visitar meu GitHub ↗</a>
+                <a class="back" href="curriculum.html">Ver currículo</a>
+            </section>
+            <section aria-labelledby="projetos">
+                <h2 id="projetos">Projetos no GitHub</h2>
+                <p>Repositórios próprios, apresentados pela atualização mais recente.</p>
+                <p id="status" role="status">Carregando os projetos…</p>
+                <div id="repositories" class="projects"></div>
+                <button id="retry" type="button" hidden>Tentar novamente</button>
+                <noscript>
+                    <p>Ative o JavaScript para carregar os projetos ou <a href="https://github.com/ffogasso?tab=repositories">consulte os repositórios no GitHub</a>.</p>
+                </noscript>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container">
+                <p>Blog pessoal de Filipe Fogasso Torella — WebLab</p>
+            </div>
+        </footer>
+    </body>
+</html>

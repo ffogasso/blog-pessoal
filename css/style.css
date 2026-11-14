@@ -1,0 +1,516 @@
+:root {
+    color-scheme: light;
+    --color-header: #0f172a;
+    --color-header-text: #f8fafc;
+    --color-header-muted: #cbd5e1;
+    --color-background: #f5f7fa;
+    --color-surface: #ffffff;
+    --color-text: #172b40;
+    --color-muted: #486079;
+    --color-primary: #145ba1;
+    --color-primary-hover: #103f6e;
+    --color-soft: #eaf1f8;
+    --color-border: #d5dde6;
+    --color-focus: #a64500;
+    --shadow-card: 0 4px 16px rgb(15 23 42 / 4%);
+    --font-size-body: 1rem;
+    --font-size-small: .9rem;
+    --font-size-title: clamp(2rem, 4.2vw, 3.5rem);
+    --font-weight-body: 400;
+    --font-weight-heading: 700;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --space-1: .5rem;
+    --space-2: 1rem;
+    --space-3: 1.5rem;
+    --space-4: 2rem;
+    --space-5: 3rem;
+    --space-6: 4rem;
+    --radius-small: .5rem;
+    --radius-card: 1rem;
+    --border: 1px solid var(--color-border);
+    --content-width: 70rem;
+    --transition: 160ms ease;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: var(--space-2);
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-body);
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+}
+
+.container {
+    width: calc(100% - 3rem);
+    max-width: var(--content-width);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main {
+    flex: 1;
+    min-width: 0;
+    padding-block: var(--space-5) var(--space-6);
+}
+
+main > :first-child {
+    margin-top: 0;
+}
+
+main > p {
+    max-width: 75ch;
+}
+
+h1, h2, h3 {
+    font-weight: var(--font-weight-heading);
+    line-height: 1.2;
+    text-wrap: balance;
+}
+
+h1 {
+    max-width: 24ch;
+    font-size: var(--font-size-title);
+    letter-spacing: -.045em;
+    margin-block: 0 var(--space-3);
+}
+
+h2 {
+    font-size: clamp(1.4rem, 2.6vw, 2rem);
+    letter-spacing: -.025em;
+    margin-block: var(--space-4) var(--space-2);
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-block: var(--space-3) var(--space-2);
+}
+
+p {
+    margin-block: 0 var(--space-3);
+}
+
+li + li {
+    margin-top: var(--space-1);
+}
+
+ul, ol {
+    padding-inline-start: 1.5rem;
+}
+
+li::marker {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration-thickness: 1px;
+    text-underline-offset: .22em;
+    transition: color var(--transition), background-color var(--transition), border-color var(--transition);
+}
+
+a:hover {
+    color: var(--color-primary-hover);
+}
+
+:where(a, button, input, textarea, select, [tabindex]):focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 4px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.skip-link {
+    position: absolute;
+    top: .5rem;
+    left: 1rem;
+    z-index: 10;
+    padding: .6rem 1rem;
+    background: var(--color-surface);
+    border: var(--border);
+    border-radius: var(--radius-small);
+    transform: translateY(-180%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+.site-header {
+    background: var(--color-header);
+    color: var(--color-header-text);
+    border-bottom: 1px solid var(--color-header);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+    padding-block: .8rem;
+}
+
+.brand {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 750;
+    letter-spacing: -.03em;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .25rem;
+}
+
+.site-nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: .5rem .8rem;
+    border-radius: var(--radius-small);
+    color: var(--color-header-muted);
+    font-size: var(--font-size-small);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    background: var(--color-soft);
+    color: var(--color-primary-hover);
+}
+
+.site-nav a[aria-current="page"] {
+    background: var(--color-soft);
+    color: var(--color-primary-hover);
+}
+
+.site-footer {
+    border-top: var(--border);
+    background: var(--color-surface);
+    color: var(--color-muted);
+    font-size: .9rem;
+}
+
+.site-footer .container {
+    padding-block: var(--space-3);
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.button, button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-1);
+    min-height: 44px;
+    max-width: 100%;
+    padding: .7rem 1.2rem;
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius-small);
+    background: var(--color-primary);
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color var(--transition), border-color var(--transition);
+}
+
+.button:hover, button:enabled:hover {
+    background: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
+    color: white;
+}
+
+button:disabled {
+    background: var(--color-soft);
+    color: var(--color-muted);
+    border-color: var(--color-border);
+    cursor: not-allowed;
+}
+
+.posts-grid, .recipes-grid, .resume-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+}
+
+.card, .resume-grid > section, .recipe-main > section {
+    min-width: 0;
+    background: var(--color-surface);
+    border: var(--border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    padding: var(--space-4);
+}
+
+.card > :first-child, .resume-grid > section > :first-child {
+    margin-top: 0;
+}
+
+.card > :last-child, .resume-grid > section > :last-child {
+    margin-bottom: 0;
+}
+
+.home-main > h1 {
+    margin-top: var(--space-4);
+}
+
+.home-main > p {
+    color: var(--color-muted);
+    font-size: 1.15rem;
+}
+
+.home-main > section {
+    margin-top: var(--space-5);
+}
+
+.posts-grid {
+    margin-top: var(--space-3);
+}
+
+.resume-grid {
+    margin-top: var(--space-4);
+}
+
+.resume-grid > .education {
+    grid-column: 1 / -1;
+}
+
+address {
+    padding: var(--space-3);
+    background: var(--color-soft);
+    border-inline-start: 3px solid var(--color-primary);
+    border-radius: var(--radius-small);
+    font-style: normal;
+}
+
+address + p {
+    color: var(--color-muted);
+    margin-top: var(--space-2);
+}
+
+.table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    border: var(--border);
+    border-radius: var(--radius-small);
+}
+
+.table-scroll:focus-visible {
+    outline-offset: 2px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .95rem;
+}
+
+caption {
+    padding: var(--space-2);
+    color: var(--color-muted);
+    text-align: left;
+}
+
+th, td {
+    padding: var(--space-2);
+    text-align: left;
+    vertical-align: top;
+    border-top: var(--border);
+}
+
+thead th {
+    background: var(--color-soft);
+}
+
+tbody th {
+    font-weight: 650;
+}
+
+form {
+    max-width: 52rem;
+    display: grid;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+}
+
+fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: var(--space-3);
+    border: var(--border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+}
+
+legend {
+    padding-inline: .5rem;
+    font-weight: 700;
+}
+
+fieldset p:last-child, form > p:last-child {
+    margin-bottom: 0;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: .4rem;
+    font-weight: 600;
+}
+
+input, textarea, select {
+    width: 100%;
+    min-width: 0;
+    padding: .8rem 1rem;
+    border: var(--border);
+    border-radius: var(--radius-small);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+    line-height: 1.5;
+    transition: border-color var(--transition);
+}
+
+input:hover, textarea:hover, select:hover {
+    border-color: var(--color-muted);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 10rem;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius-small);
+}
+
+figure {
+    min-width: 0;
+    margin: var(--space-3) 0;
+}
+
+figure img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    background: var(--color-soft);
+}
+
+figcaption {
+    margin-top: var(--space-1);
+    color: var(--color-muted);
+    font-size: .85rem;
+}
+
+.recipes-grid {
+    padding-left: 1.5rem;
+    margin-top: var(--space-4);
+    align-items: start;
+}
+
+.recipes-grid > li {
+    min-width: 0;
+    margin: 0;
+    padding-left: .25rem;
+}
+
+.recipes-grid article h2 {
+    font-size: 1.6rem;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 var(--space-3);
+    margin-top: var(--space-4);
+}
+
+.photo-grid > h2 {
+    grid-column: 1 / -1;
+    margin-top: 0;
+}
+
+.recipe-main > ul, .recipe-main > ol {
+    max-width: 80ch;
+}
+
+mark {
+    padding: .1rem .3rem;
+    background: #f8e7b0;
+    color: var(--color-text);
+    border-radius: .2rem;
+}
+
+q {
+    color: var(--color-primary-hover);
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.profile-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+}
+
+.profile-heading h1 {
+    margin: 0;
+}
+
+.profile-photo {
+    width: 7rem;
+    height: 7rem;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 4px solid var(--color-surface);
+}
+
+.about-main {
+    max-width: 56rem;
+}
+
+.about-main > ul {
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-surface);
+    border: var(--border);
+    border-radius: var(--radius-card);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}

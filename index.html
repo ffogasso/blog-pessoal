@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home | Blog do Filipe</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <link rel="stylesheet" href="css/interactivity.css">
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <p class="brand">Blog do Filipe</p>
+                <nav class="site-nav" aria-label="Navegação principal">
+                    <a href="index.html" aria-current="page">Home</a>
+                    <a href="about.html">Sobre Mim</a>
+                    <a href="curriculum.html">Currículo</a>
+                    <a href="portfolio.html">Portfólio</a>
+                    <a href="receitas.html">Receitas Favoritas</a>
+                    <a href="contact.html">Contato</a>
+                </nav>
+            </div>
+            <div class="container preference-tools" data-preferences hidden>
+                <div class="preference-tools-group" role="group" aria-label="Tema da página">
+                    <button type="button" id="theme-toggle" aria-pressed="false">Tema: claro</button>
+                </div>
+                <div class="preference-tools-group" role="group" aria-label="Tamanho da fonte">
+                    <span class="preference-label">Leitura</span>
+                    <button type="button" id="font-decrease" aria-label="Diminuir tamanho da fonte">A−</button>
+                    <button type="button" id="font-reset" aria-label="Restaurar tamanho original da fonte">A</button>
+                    <button type="button" id="font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
+                    <span id="font-current" class="font-current">Fonte: 100%</span>
+                </div>
+                <p id="preferences-status" class="visually-hidden" role="status" aria-live="polite"></p>
+            </div>
+        </header>
+        <main id="conteudo" class="container home-main">
+            <h1>Bem-vindo ao meu blog!</h1>
+            <p>Sou Filipe Fogasso Torella, estudante de Ciência da Computação. Aqui compartilho minha trajetória, meus interesses em tecnologia e cibersegurança e algumas receitas favoritas.</p>
+            <section aria-labelledby="ultimas-postagens">
+                <h2 id="ultimas-postagens">Últimas Postagens</h2>
+                <div class="posts-grid">
+                    <article class="card">
+                        <h3><a href="about.html">Minha trajetória na tecnologia</a></h3>
+                        <p>Conheça minha história, meus objetivos e meus hobbies.</p>
+                    </article>
+                    <article class="card">
+                        <h3><a href="m-maracuja.html">Mousse de Maracujá</a></h3>
+                        <p>Confira os ingredientes e o modo de preparo desta sobremesa.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container">
+                <p>Blog pessoal de Filipe Fogasso Torella — WebLab</p>
+            </div>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contato | Blog do Filipe</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <link rel="stylesheet" href="css/interactivity.css">
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <p class="brand">Blog do Filipe</p>
+                <nav class="site-nav" aria-label="Navegação principal">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">Sobre Mim</a>
+                    <a href="curriculum.html">Currículo</a>
+                    <a href="portfolio.html">Portfólio</a>
+                    <a href="receitas.html">Receitas Favoritas</a>
+                    <a href="contact.html" aria-current="page">Contato</a>
+                </nav>
+            </div>
+            <div class="container preference-tools" data-preferences hidden>
+                <div class="preference-tools-group" role="group" aria-label="Tema da página">
+                    <button type="button" id="theme-toggle" aria-pressed="false">Tema: claro</button>
+                </div>
+                <div class="preference-tools-group" role="group" aria-label="Tamanho da fonte">
+                    <span class="preference-label">Leitura</span>
+                    <button type="button" id="font-decrease" aria-label="Diminuir tamanho da fonte">A−</button>
+                    <button type="button" id="font-reset" aria-label="Restaurar tamanho original da fonte">A</button>
+                    <button type="button" id="font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
+                    <span id="font-current" class="font-current">Fonte: 100%</span>
+                </div>
+                <p id="preferences-status" class="visually-hidden" role="status" aria-live="polite"></p>
+            </div>
+        </header>
+        <main id="conteudo" class="container contact-main">
+            <h1>Contato</h1>
+            <p>Preencha os campos abaixo. Este formulário é uma estrutura acadêmica e ainda não envia mensagens.</p>
+            <form id="contact-form">
+                <p id="form-feedback" class="form-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+                <fieldset>
+                    <legend>Seus dados</legend>
+                    <p><label for="nome">Nome (obrigatório)</label><br><input type="text" id="nome" aria-describedby="nome-error" name="nome" autocomplete="name" required><span id="nome-error" class="field-error" aria-live="polite"></span></p>
+                    <p><label for="email">E-mail (obrigatório)</label><br><input type="email" id="email" aria-describedby="email-error" name="email" autocomplete="email" required><span id="email-error" class="field-error" aria-live="polite"></span></p>
+                </fieldset>
+                <fieldset>
+                    <legend>Sua mensagem</legend>
+                    <p><label for="assunto">Assunto (obrigatório)</label><br><input type="text" id="assunto" aria-describedby="assunto-error" name="assunto" required><span id="assunto-error" class="field-error" aria-live="polite"></span></p>
+                    <p>
+                        <label for="mensagem">Mensagem (obrigatória)</label>
+                        <br>
+                        <textarea id="mensagem" aria-describedby="mensagem-error" name="mensagem" rows="6" cols="40" required></textarea>
+                        <span id="mensagem-error" class="field-error" aria-live="polite"></span>
+                    </p>
+                </fieldset>
+                <p><button type="submit" disabled>Validar formulário</button></p>
+                <noscript>
+                    <p>Ative o JavaScript para validar este formulário. Nenhuma mensagem é enviada.</p>
+                </noscript>
+            </form>
+        </main>
+        <footer class="site-footer">
+            <div class="container">
+                <p>Blog pessoal de Filipe Fogasso Torella — WebLab</p>
+            </div>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Receitas Favoritas | Blog do Filipe</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <link rel="stylesheet" href="css/interactivity.css">
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <p class="brand">Blog do Filipe</p>
+                <nav class="site-nav" aria-label="Navegação principal">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">Sobre Mim</a>
+                    <a href="curriculum.html">Currículo</a>
+                    <a href="portfolio.html">Portfólio</a>
+                    <a href="receitas.html" aria-current="page">Receitas Favoritas</a>
+                    <a href="contact.html">Contato</a>
+                </nav>
+            </div>
+            <div class="container preference-tools" data-preferences hidden>
+                <div class="preference-tools-group" role="group" aria-label="Tema da página">
+                    <button type="button" id="theme-toggle" aria-pressed="false">Tema: claro</button>
+                </div>
+                <div class="preference-tools-group" role="group" aria-label="Tamanho da fonte">
+                    <span class="preference-label">Leitura</span>
+                    <button type="button" id="font-decrease" aria-label="Diminuir tamanho da fonte">A−</button>
+                    <button type="button" id="font-reset" aria-label="Restaurar tamanho original da fonte">A</button>
+                    <button type="button" id="font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
+                    <span id="font-current" class="font-current">Fonte: 100%</span>
+                </div>
+                <p id="preferences-status" class="visually-hidden" role="status" aria-live="polite"></p>
+            </div>
+        </header>
+        <main id="conteudo" class="container recipes-main">
+            <h1>Receitas Favoritas</h1>
+            <p>Minhas receitas favoritas: confira os ingredientes e o preparo passo a passo. A mousse tem uma página dedicada.</p>
+            <ol class="recipes-grid">
+                <li>
+                    <article class="card">
+                        <h2>Mousse de Maracujá</h2>
+                        <figure>
+                            <img src="assets/receitas/mousse.jpg" alt="Mousse de maracujá pronta para servir" width="480" loading="lazy">
+                        </figure>
+                        <p>Uma sobremesa cremosa e fácil de preparar. Confira os ingredientes e o passo a passo da receita do professor na página dedicada.</p>
+                        <p><a href="m-maracuja.html">Abrir a página da Mousse de Maracujá</a></p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h2>Lasanha à bolonhesa</h2>
+                        <figure>
+                            <img src="assets/receitas/lasanha.jpg" alt="Lasanha à bolonhesa com camadas de massa e molho" width="480" loading="lazy">
+                        </figure>
+                        <h3>Ingredientes</h3>
+                        <ol>
+                            <li>500 g de carne moída; 1/2 xícara de cebola, 2/3 de xícara de cenoura e 2/3 de xícara de salsão picados.</li>
+                            <li>1 colher de óleo, 3 colheres de manteiga, 1 xícara de leite, 1 xícara de vinho branco seco e 1 lata de tomate pelado.</li>
+                            <li>Molho branco: 1 litro de leite, 3 colheres de manteiga e 3 colheres de farinha de trigo.</li>
+                            <li>500 g de massa para lasanha e 3/4 de xícara de parmesão ralado.</li>
+                            <li>Sal, pimenta e noz-moscada a gosto.</li>
+                        </ol>
+                        <h3>Modo de preparo</h3>
+                        <ol>
+                            <li>Refogue cebola, cenoura e salsão no óleo com manteiga. Junte a carne e mexa até perder a cor vermelha.</li>
+                            <li>Acrescente leite e noz-moscada; deixe reduzir. Adicione vinho e espere evaporar. Junte tomate e cozinhe em fogo baixo por 30 minutos, adicionando água quente se necessário.</li>
+                            <li>Para o molho branco, derreta manteiga, misture farinha e incorpore leite aos poucos. Tempere e mexa até engrossar.</li>
+                            <li>Prepare a massa conforme a embalagem. Alterne camadas de molho branco, bolonhesa e massa no refratário; finalize com parmesão.</li>
+                            <li>Asse em forno preaquecido a 180 °C por cerca de 20 minutos, respeitando o tempo indicado na embalagem da massa.</li>
+                        </ol>
+                        <p>Receita adaptada de <a href="https://www.receiteria.com.br/receita/lasanha-a-bolonhesa/">Receiteria — Lasanha à bolonhesa</a>.</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h2>Brigadeiro</h2>
+                        <figure>
+                            <img src="assets/receitas/brigadeiro.jpg" alt="Brigadeiro coberto com chocolate granulado em uma forminha" width="480" loading="lazy">
+                        </figure>
+                        <p>Um doce de chocolate clássico para festas ou para a sobremesa.</p>
+                        <h3>Ingredientes</h3>
+                        <ol>
+                            <li>1 lata de leite condensado (395 g).</li>
+                            <li>1 colher de sopa de manteiga, mais um pouco para untar.</li>
+                            <li>4 colheres de sopa de chocolate em pó.</li>
+                            <li>Chocolate granulado para finalizar.</li>
+                        </ol>
+                        <h3>Modo de preparo</h3>
+                        <ol>
+                            <li>Misture leite condensado, manteiga e chocolate em pó em uma panela.</li>
+                            <li>Cozinhe em fogo baixo, mexendo continuamente, até a mistura engrossar e soltar do fundo.</li>
+                            <li>Transfira para um prato untado e espere esfriar completamente.</li>
+                            <li>Unte as mãos, modele bolinhas e passe no granulado.</li>
+                        </ol>
+                        <p>Receita adaptada de <a href="https://www.youtube.com/watch?v=u4fJ5pnpzyg">TudoGostoso — Brigadeiro</a>.</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h2>Bolo de cenoura</h2>
+                        <figure>
+                            <img src="assets/receitas/bolo-cenoura.jpg" alt="Bolo de cenoura com cobertura de chocolate" width="480" loading="lazy">
+                        </figure>
+                        <p>Bolo de cenoura de liquidificador com cobertura de chocolate.</p>
+                        <h3>Ingredientes</h3>
+                        <ol>
+                            <li>3 cenouras médias descascadas e picadas.</li>
+                            <li>3 ovos.</li>
+                            <li>1 xícara de chá de óleo.</li>
+                            <li>2 xícaras de chá de açúcar.</li>
+                            <li>2 xícaras de chá de farinha de trigo.</li>
+                            <li>1 colher de sopa de fermento químico e 1 pitada de sal.</li>
+                            <li>Cobertura: 4 colheres de sopa de chocolate em pó, 4 de açúcar, 4 de leite e 1 de manteiga.</li>
+                            <li>Manteiga e farinha para preparar a forma.</li>
+                        </ol>
+                        <h3>Modo de preparo</h3>
+                        <ol>
+                            <li>Preaqueça o forno a 180 °C. Unte e enfarinhe uma forma média.</li>
+                            <li>Bata no liquidificador cenoura, ovos, óleo e açúcar até obter uma mistura lisa.</li>
+                            <li>Em uma tigela, incorpore a farinha e o sal. Misture delicadamente o fermento por último.</li>
+                            <li>Coloque na forma e asse por aproximadamente 40 minutos, até um palito sair sem massa crua.</li>
+                            <li>Em uma panela, aqueça os ingredientes da cobertura, mexendo até engrossar levemente. Espalhe sobre o bolo e espere amornar.</li>
+                        </ol>
+                        <p>Receita adaptada de <a href="https://receitas.globo.com/tipos-de-prato/bolos/bolo-de-cenoura-de-liquidificador-4e80cb6a8811965be7003c43.ghtml">Receitas Globo — Bolo de cenoura de liquidificador</a>.</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h2>Panqueca de banana proteica</h2>
+                        <figure>
+                            <img src="assets/receitas/panqueca-banana.jpg" alt="Panquecas de banana empilhadas com rodelas de banana" width="480" loading="lazy">
+                        </figure>
+                        <p>Uma opção de café da manhã com banana, aveia, ovo e whey protein.</p>
+                        <h3>Ingredientes</h3>
+                        <ol>
+                            <li>1 banana madura.</li>
+                            <li>1 ovo.</li>
+                            <li>2 colheres de sopa de aveia em flocos finos.</li>
+                            <li>1 medida de whey protein (aproximadamente 30 g).</li>
+                            <li>2 a 4 colheres de sopa de água para ajustar a consistência.</li>
+                            <li>Canela em pó a gosto e um pouco de óleo para untar.</li>
+                        </ol>
+                        <h3>Modo de preparo</h3>
+                        <ol>
+                            <li>Amasse a banana e misture com o ovo.</li>
+                            <li>Acrescente aveia, whey e canela. Adicione água aos poucos até obter uma massa cremosa.</li>
+                            <li>Aqueça uma frigideira antiaderente levemente untada, em fogo baixo.</li>
+                            <li>Distribua pequenas porções. Quando a base firmar e dourar, vire com uma espátula.</li>
+                            <li>Cozinhe o outro lado até a massa estar firme e o ovo completamente cozido. Sirva em seguida.</li>
+                        </ol>
+                        <p>Receita adaptada de <a href="https://receitas.globo.com/receitas-da-tv/mais-voce/panqueca-de-whey-protein.ghtml">Receitas Globo — Panqueca de whey protein</a>.</p>
+                    </article>
+                </li>
+            </ol>
+        </main>
+        <footer class="site-footer">
+            <div class="container">
+                <p>Blog pessoal de Filipe Fogasso Torella — WebLab</p>
+            </div>
+        </footer>
+    </body>
+</html>
