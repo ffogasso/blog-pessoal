@@ -1,12 +1,10 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
     <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
         <title>Currículo | Blog do Filipe</title>
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/responsive.css">
-        <link rel="stylesheet" href="css/interactivity.css">
+        <link href="css/style.css" rel="stylesheet">
         <script src="js/script.js"></script>
     </head>
     <body>
@@ -14,30 +12,30 @@
         <header class="site-header">
             <div class="container header-inner">
                 <p class="brand">Blog do Filipe</p>
-                <nav class="site-nav" aria-label="Navegação principal">
+                <nav aria-label="Navegação principal" class="site-nav">
                     <a href="index.html">Home</a>
                     <a href="about.html">Sobre Mim</a>
-                    <a href="curriculum.html" aria-current="page">Currículo</a>
+                    <a aria-current="page" href="curriculum.html">Currículo</a>
                     <a href="portfolio.html">Portfólio</a>
                     <a href="receitas.html">Receitas Favoritas</a>
                     <a href="contact.html">Contato</a>
                 </nav>
             </div>
             <div class="container preference-tools" data-preferences hidden>
-                <div class="preference-tools-group" role="group" aria-label="Tema da página">
-                    <button type="button" id="theme-toggle" aria-pressed="false">Tema: claro</button>
+                <div aria-label="Tema da página" class="preference-tools-group" role="group">
+                    <button aria-pressed="false" id="theme-toggle" type="button">Tema: claro</button>
                 </div>
-                <div class="preference-tools-group" role="group" aria-label="Tamanho da fonte">
+                <div aria-label="Tamanho da fonte" class="preference-tools-group" role="group">
                     <span class="preference-label">Leitura</span>
-                    <button type="button" id="font-decrease" aria-label="Diminuir tamanho da fonte">A−</button>
-                    <button type="button" id="font-reset" aria-label="Restaurar tamanho original da fonte">A</button>
-                    <button type="button" id="font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
-                    <span id="font-current" class="font-current">Fonte: 100%</span>
+                    <button aria-label="Diminuir tamanho da fonte" id="font-decrease" type="button">A−</button>
+                    <button aria-label="Restaurar tamanho original da fonte" id="font-reset" type="button">A</button>
+                    <button aria-label="Aumentar tamanho da fonte" id="font-increase" type="button">A+</button>
+                    <span class="font-current" id="font-current">Fonte: 100%</span>
                 </div>
-                <p id="preferences-status" class="visually-hidden" role="status" aria-live="polite"></p>
+                <p aria-live="polite" class="visually-hidden" id="preferences-status" role="status"></p>
             </div>
         </header>
-        <main id="conteudo" class="container resume-main">
+        <main class="container resume-main" id="conteudo">
             <h1>Currículo — Filipe Fogasso Torella</h1>
             <address>
                 Passo Fundo - RS
@@ -49,62 +47,36 @@
                 <a href="https://github.com/ffogasso">GitHub: ffogasso</a>
             </address>
             <p>CNH e veículo próprio.</p>
-            <div class="resume-grid">
+            <div class="secoes-curriculo">
                 <section>
                     <h2>Objetivo profissional</h2>
                     <p>Estágio em TI, com preferência por desenvolvimento de software. Estudante de Ciência da Computação com base em Python, C++, HTML, CSS e JavaScript, experiência prática na indústria e vontade de aprender. Disponível nos turnos da manhã ou da tarde.</p>
                 </section>
                 <section class="education">
                     <h2 id="formacao">Formação acadêmica</h2>
-                    <div class="table-scroll" role="region" aria-labelledby="formacao" tabindex="0">
+                    <div aria-labelledby="formacao" class="table-scroll" role="region" tabindex="0">
                         <table>
-                            <caption>
-                                Formação e situação dos estudos
-                            </caption>
+                            <caption>Formação e situação dos estudos</caption>
                             <thead>
                                 <tr>
-                                    <th scope="col">
-                                        Curso
-                                    </th>
-                                    <th scope="col">
-                                        Instituição
-                                    </th>
-                                    <th scope="col">
-                                        Situação
-                                    </th>
-                                    <th scope="col">
-                                        Detalhes
-                                    </th>
+                                    <th scope="col">Curso</th>
+                                    <th scope="col">Instituição</th>
+                                    <th scope="col">Situação</th>
+                                    <th scope="col">Detalhes</th>
                                 </tr>
                             </thead>
                             <tbody>
                                 <tr>
-                                    <th scope="row">
-                                        Ciência da Computação
-                                    </th>
-                                    <td>
-                                        Universidade de Passo Fundo (UPF)
-                                    </td>
-                                    <td>
-                                        Em andamento — 1º de 8 semestres
-                                    </td>
-                                    <td>
-                                        Aulas à noite. Disciplinas: Algoritmos e Programação, Laboratório de Circuitos Digitais, WebLab e Robótica Computacional.
-                                    </td>
+                                    <th scope="row">Ciência da Computação</th>
+                                    <td>Universidade de Passo Fundo (UPF)</td>
+                                    <td>Em andamento — 1º de 8 semestres</td>
+                                    <td>Aulas à noite. Disciplinas: Algoritmos e Programação, Laboratório de Circuitos Digitais, WebLab e Robótica Computacional.</td>
                                 </tr>
                                 <tr>
-                                    <th scope="row">
-                                        Ensino médio
-                                    </th>
-                                    <td>
-                                        NEEJA PF
-                                    </td>
-                                    <td>
-                                        Concluído
-                                    </td>
-                                    <td>
-                                        —
-                                    </td>
+                                    <th scope="row">Ensino médio</th>
+                                    <td>NEEJA PF</td>
+                                    <td>Concluído</td>
+                                    <td>—</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -123,27 +95,59 @@
                 </section>
                 <section>
                     <h2>Projetos e portfólio</h2>
-                    <p><a href="portfolio.html">Conheça meu portfólio</a>, com os repositórios públicos do meu GitHub.</p>
+                    <p>
+                        <a href="portfolio.html">Conheça meu portfólio</a>
+                        , com os repositórios públicos do meu GitHub.
+                    </p>
                     <ul>
-                        <li><strong>Semáforo com botão (Arduino):</strong> semáforo em que o buzzer apita enquanto a luz verde está acesa, como auxílio sonoro para pessoas que precisam. Utiliza botão, LEDs e buzzer. Desenvolvido em Robótica Computacional.</li>
-                        <li><strong>Página de links pessoais:</strong> página web feita com HTML, CSS e JavaScript, publicada no <a href="https://github.com/ffogasso">GitHub</a>.</li>
+                        <li>
+                            <strong>Semáforo com botão (Arduino):</strong>
+                            semáforo em que o buzzer apita enquanto a luz verde está acesa, como auxílio sonoro para pessoas que precisam. Utiliza botão, LEDs e buzzer. Desenvolvido em Robótica Computacional.
+                        </li>
+                        <li>
+                            <strong>Página de links pessoais:</strong>
+                            página web feita com HTML, CSS e JavaScript, publicada no
+                            <a href="https://github.com/ffogasso">GitHub</a>
+                            .
+                        </li>
                     </ul>
                 </section>
                 <section>
                     <h2>Cursos</h2>
                     <ul>
-                        <li><strong>Fundamentos da programação web:</strong> HTML, CSS, JavaScript, Git e GitHub — Rocketseat, 2024. Certificado de conclusão.</li>
-                        <li><strong>Python 3 completo:</strong> Udemy. Em andamento, fundamentos da linguagem.</li>
-                        <li><strong>Java completo e Spring Boot:</strong> Udemy. Em andamento.</li>
+                        <li>
+                            <strong>Fundamentos da programação web:</strong>
+                            HTML, CSS, JavaScript, Git e GitHub — Rocketseat, 2024. Certificado de conclusão.
+                        </li>
+                        <li>
+                            <strong>Python 3 completo:</strong>
+                            Udemy. Em andamento, fundamentos da linguagem.
+                        </li>
+                        <li>
+                            <strong>Java completo e Spring Boot:</strong>
+                            Udemy. Em andamento.
+                        </li>
                     </ul>
                 </section>
                 <section>
                     <h2>Habilidades e idiomas</h2>
                     <ul>
-                        <li><strong>Programação:</strong> lógica de programação, Python (básico), C++ (básico), HTML, CSS e JavaScript (fundamentos). Aprendendo Java para desenvolver projetos de back-end.</li>
-                        <li><strong>Ferramentas:</strong> Git e GitHub (básico), Linux Debian (uso em desenvolvimento, com terminal) e Arduino (botões, LEDs e buzzer).</li>
-                        <li><strong>Prática:</strong> leitura de instruções técnicas e treinamento de colegas.</li>
-                        <li><strong>Idiomas:</strong> inglês e espanhol, compreensão básica.</li>
+                        <li>
+                            <strong>Programação:</strong>
+                            lógica de programação, Python (básico), C++ (básico), HTML, CSS e JavaScript (fundamentos). Aprendendo Java para desenvolver projetos de back-end.
+                        </li>
+                        <li>
+                            <strong>Ferramentas:</strong>
+                            Git e GitHub (básico), Linux Debian (uso em desenvolvimento, com terminal) e Arduino (botões, LEDs e buzzer).
+                        </li>
+                        <li>
+                            <strong>Prática:</strong>
+                            leitura de instruções técnicas e treinamento de colegas.
+                        </li>
+                        <li>
+                            <strong>Idiomas:</strong>
+                            inglês e espanhol, compreensão básica.
+                        </li>
                     </ul>
                 </section>
             </div>

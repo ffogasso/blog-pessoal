@@ -1,12 +1,10 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
     <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
         <title>Sobre Mim | Blog do Filipe</title>
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/responsive.css">
-        <link rel="stylesheet" href="css/interactivity.css">
+        <link href="css/style.css" rel="stylesheet">
         <script src="js/script.js"></script>
     </head>
     <body>
@@ -14,9 +12,9 @@
         <header class="site-header">
             <div class="container header-inner">
                 <p class="brand">Blog do Filipe</p>
-                <nav class="site-nav" aria-label="Navegação principal">
+                <nav aria-label="Navegação principal" class="site-nav">
                     <a href="index.html">Home</a>
-                    <a href="about.html" aria-current="page">Sobre Mim</a>
+                    <a aria-current="page" href="about.html">Sobre Mim</a>
                     <a href="curriculum.html">Currículo</a>
                     <a href="portfolio.html">Portfólio</a>
                     <a href="receitas.html">Receitas Favoritas</a>
@@ -24,23 +22,23 @@
                 </nav>
             </div>
             <div class="container preference-tools" data-preferences hidden>
-                <div class="preference-tools-group" role="group" aria-label="Tema da página">
-                    <button type="button" id="theme-toggle" aria-pressed="false">Tema: claro</button>
+                <div aria-label="Tema da página" class="preference-tools-group" role="group">
+                    <button aria-pressed="false" id="theme-toggle" type="button">Tema: claro</button>
                 </div>
-                <div class="preference-tools-group" role="group" aria-label="Tamanho da fonte">
+                <div aria-label="Tamanho da fonte" class="preference-tools-group" role="group">
                     <span class="preference-label">Leitura</span>
-                    <button type="button" id="font-decrease" aria-label="Diminuir tamanho da fonte">A−</button>
-                    <button type="button" id="font-reset" aria-label="Restaurar tamanho original da fonte">A</button>
-                    <button type="button" id="font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
-                    <span id="font-current" class="font-current">Fonte: 100%</span>
+                    <button aria-label="Diminuir tamanho da fonte" id="font-decrease" type="button">A−</button>
+                    <button aria-label="Restaurar tamanho original da fonte" id="font-reset" type="button">A</button>
+                    <button aria-label="Aumentar tamanho da fonte" id="font-increase" type="button">A+</button>
+                    <span class="font-current" id="font-current">Fonte: 100%</span>
                 </div>
-                <p id="preferences-status" class="visually-hidden" role="status" aria-live="polite"></p>
+                <p aria-live="polite" class="visually-hidden" id="preferences-status" role="status"></p>
             </div>
         </header>
-        <main id="conteudo" class="container about-main">
+        <main class="container about-main" id="conteudo">
             <div class="profile-heading">
                 <h1>Filipe Fogasso Torella</h1>
-                <img class="profile-photo" width="100" height="100" src="assets/eu.jpeg" alt="Foto de Filipe Fogasso Torella">
+                <img alt="Foto de Filipe Fogasso Torella" class="profile-photo" height="100" src="assets/eu.jpeg" width="100">
             </div>
             <p>Meu nome é Filipe, tenho 19 anos e escolhi Ciência da Computação porque sempre tive muito interesse e uma certa afinidade com tecnologia. Tenho contato com PCs desde os meus 8 anos e, desde então, nunca mais larguei. Sempre fui aquele tipo de pessoa que gosta de mexer, testar coisas e tentar entender como tudo funciona.</p>
             <p>Com o passar do tempo, fui me aprofundando cada vez mais na área e acabei desenvolvendo um interesse maior por cibersegurança. Acho muito interessante a ideia de entender como os sistemas funcionam, descobrir possíveis vulnerabilidades e, principalmente, aprender formas de protegê-los.</p>
@@ -50,23 +48,43 @@
             <ul>
                 <li>Aprender a programar</li>
                 <li>Começar a trabalhar na área</li>
-                <li>Começar a lidar com cibersegurança <strong>(motivo real da escolha do curso)</strong></li>
-                <li><strong>Aprofundar-me cada vez mais</strong></li>
+                <li>
+                    Começar a lidar com cibersegurança
+                    <strong>(motivo real da escolha do curso)</strong>
+                </li>
+                <li>
+                    <strong>Aprofundar-me cada vez mais</strong>
+                </li>
             </ul>
             <h2>Interesses e Hobbies</h2>
             <ul>
                 <li>Futebol</li>
                 <li>Academia</li>
                 <li>Jogos</li>
-                <li><a href="xadrez.html">Xadrez — jogar contra o computador</a></li>
+                <li>
+                    <a href="xadrez.html">Xadrez — jogar contra o computador</a>
+                </li>
                 <li>Automóveis</li>
-                <li>Música <br><a href="https://www.letras.mus.br/avenged-sevenfold/cosmic/">Música Favorita</a></li>
+                <li>
+                    Música
+                    <br>
+                    <a href="https://www.letras.mus.br/avenged-sevenfold/cosmic/">Música Favorita</a>
+                </li>
             </ul>
             <h2>Filmes ou Livros</h2>
             <ul>
-                <li>Dark - <i>Série</i></li>
-                <li>Carros - <i>Disney</i></li>
-                <li>Bleach - <i>Anime</i></li>
+                <li>
+                    Dark -
+                    <i>Série</i>
+                </li>
+                <li>
+                    Carros -
+                    <i>Disney</i>
+                </li>
+                <li>
+                    Bleach -
+                    <i>Anime</i>
+                </li>
             </ul>
         </main>
         <footer class="site-footer">

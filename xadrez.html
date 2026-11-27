@@ -1,93 +1,96 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-page="chess">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xadrez | Blog do Filipe</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/chess.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/interactivity.css">
-    <link rel="stylesheet" href="css/chess-preferences.css">
-    <script src="js/script.js"></script>
-    <script src="js/chess-engine.js" defer></script>
-    <script src="js/chess.js" defer></script>
-</head>
-<body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <header class="site-header">
-        <div class="container header-inner">
-            <p class="brand">Blog do Filipe</p>
-            <nav class="site-nav" aria-label="Navegação principal">
-                <a href="index.html">Home</a>
-                <a href="about.html">Sobre Mim</a>
-                <a href="curriculum.html">Currículo</a>
-                <a href="portfolio.html">Portfólio</a>
-
-                <a href="receitas.html">Receitas Favoritas</a>
-                <a href="contact.html">Contato</a>
-            </nav>
-        </div>
-        <div class="container preference-tools" data-preferences hidden>
-                <div class="preference-tools-group" role="group" aria-label="Tema da página">
-                    <button type="button" id="theme-toggle" aria-pressed="false">Tema: claro</button>
+<html data-page="chess" lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <title>Xadrez | Blog do Filipe</title>
+        <link href="css/style.css" rel="stylesheet">
+        <link href="css/chess.css" rel="stylesheet">
+        <script src="js/script.js"></script>
+        <script src="js/chess-engine.js" defer></script>
+        <script src="js/chess.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <p class="brand">Blog do Filipe</p>
+                <nav aria-label="Navegação principal" class="site-nav">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">Sobre Mim</a>
+                    <a href="curriculum.html">Currículo</a>
+                    <a href="portfolio.html">Portfólio</a>
+                    <a href="receitas.html">Receitas Favoritas</a>
+                    <a href="contact.html">Contato</a>
+                </nav>
+            </div>
+            <div class="container preference-tools" data-preferences hidden>
+                <div aria-label="Tema da página" class="preference-tools-group" role="group">
+                    <button aria-pressed="false" id="theme-toggle" type="button">Tema: claro</button>
                 </div>
-                <div class="preference-tools-group" role="group" aria-label="Tamanho da fonte">
+                <div aria-label="Tamanho da fonte" class="preference-tools-group" role="group">
                     <span class="preference-label">Leitura</span>
-                    <button type="button" id="font-decrease" aria-label="Diminuir tamanho da fonte">A−</button>
-                    <button type="button" id="font-reset" aria-label="Restaurar tamanho original da fonte">A</button>
-                    <button type="button" id="font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
-                    <span id="font-current" class="font-current">Fonte: 100%</span>
+                    <button aria-label="Diminuir tamanho da fonte" id="font-decrease" type="button">A−</button>
+                    <button aria-label="Restaurar tamanho original da fonte" id="font-reset" type="button">A</button>
+                    <button aria-label="Aumentar tamanho da fonte" id="font-increase" type="button">A+</button>
+                    <span class="font-current" id="font-current">Fonte: 100%</span>
                 </div>
-                <p id="preferences-status" class="visually-hidden" role="status" aria-live="polite"></p>
+                <p aria-live="polite" class="visually-hidden" id="preferences-status" role="status"></p>
             </div>
         </header>
-    <main id="conteudo" class="container chess-main">
-        <h1>Uma partida de xadrez?</h1>
-        <p>Você joga com as brancas. O computador joga com as pretas, diretamente no seu navegador.</p>
-        <noscript><p>Ative o JavaScript para jogar contra o computador.</p></noscript>
-        <div class="chess-layout">
-            <section class="chess-table" aria-label="Partida de xadrez">
-                <p id="game-status" class="game-status" role="status" aria-live="polite">Preparando o tabuleiro…</p>
-                <div id="board" class="chess-board" role="group" aria-label="Tabuleiro de xadrez" aria-describedby="board-help"></div>
-                <p id="board-help" class="board-help">Selecione uma peça e depois uma casa marcada. No teclado, use as setas para navegar e Enter ou espaço para jogar. Esc cancela a seleção.</p>
-                <fieldset id="promotion" class="promotion" hidden>
-                    <legend>Promover peão para</legend>
-                    <div class="chess-actions">
-                        <button type="button" data-promotion="q">Dama</button>
-                        <button type="button" data-promotion="r">Torre</button>
-                        <button type="button" data-promotion="b">Bispo</button>
-                        <button type="button" data-promotion="n">Cavalo</button>
-                    </div>
-                </fieldset>
-            </section>
-            <aside class="chess-sidebar">
-                <section class="card" aria-labelledby="config-title">
-                    <h2 id="config-title">Sua partida</h2>
-                    <label for="difficulty">Nível do computador</label>
-                    <select id="difficulty">
-                        <option value="1">Iniciante</option>
-                        <option value="2" selected>Casual</option>
-                        <option value="3">Intermediário</option>
-                    </select>
-                    <p class="board-help">O nível altera a profundidade de análise das próximas jogadas. O adversário é um motor simples para partidas casuais.</p>
-                    <button id="new-game" type="button">Nova partida</button>
+        <main class="container chess-main" id="conteudo">
+            <h1>Uma partida de xadrez?</h1>
+            <p>Você joga com as brancas. O computador joga com as pretas, diretamente no seu navegador.</p>
+            <noscript>
+                <p>Ative o JavaScript para jogar contra o computador.</p>
+            </noscript>
+            <div class="chess-layout">
+                <section aria-label="Partida de xadrez" class="chess-table">
+                    <p aria-live="polite" class="game-status" id="game-status" role="status">Preparando o tabuleiro…</p>
+                    <div aria-describedby="board-help" aria-label="Tabuleiro de xadrez" class="chess-board" id="board" role="group"></div>
+                    <p class="board-help" id="board-help">Selecione uma peça e depois uma casa marcada. No teclado, use as setas para navegar e Enter ou espaço para jogar. Esc cancela a seleção.</p>
+                    <fieldset class="promotion" hidden id="promotion">
+                        <legend>Promover peão para</legend>
+                        <div class="chess-actions">
+                            <button data-promotion="q" type="button">Dama</button>
+                            <button data-promotion="r" type="button">Torre</button>
+                            <button data-promotion="b" type="button">Bispo</button>
+                            <button data-promotion="n" type="button">Cavalo</button>
+                        </div>
+                    </fieldset>
                 </section>
-                <section class="card" aria-labelledby="history-title">
-                    <h2 id="history-title">Lances</h2>
-                    <p id="empty-history">Seus lances aparecem aqui.</p>
-                    <ol id="move-history" class="move-history" aria-label="Histórico de lances"></ol>
-                </section>
-                <details class="card">
-                    <summary>Regras e destaques do tabuleiro</summary>
-                    <p>O contorno destaca a peça selecionada e os destinos possíveis. As últimas casas jogadas ficam realçadas; o rei em xeque recebe um aviso.</p>
-                    <p>Inclui roque, captura en passant, promoção e detecção de xeque-mate e afogamento.</p>
-                    <p>Esta versão encerra automaticamente por material insuficiente, três repetições da posição ou 50 lances de cada lado sem captura ou movimento de peão.</p>
-                </details>
-                <a href="about.html">← Voltar para Sobre Mim</a>
-            </aside>
-        </div>
-    </main>
-    <footer class="site-footer"><div class="container"><p>Blog pessoal de Filipe Fogasso Torella — WebLab</p></div></footer>
-</body>
+                <aside class="chess-sidebar">
+                    <section aria-labelledby="config-title" class="card">
+                        <h2 id="config-title">Sua partida</h2>
+                        <label for="difficulty">Nível do computador</label>
+                        <select id="difficulty">
+                            <option value="1">Iniciante</option>
+                            <option selected value="2">Casual</option>
+                            <option value="3">Intermediário</option>
+                        </select>
+                        <p class="board-help">O nível altera a profundidade de análise das próximas jogadas. O adversário é um motor simples para partidas casuais.</p>
+                        <button id="new-game" type="button">Nova partida</button>
+                    </section>
+                    <section aria-labelledby="history-title" class="card">
+                        <h2 id="history-title">Lances</h2>
+                        <p id="empty-history">Seus lances aparecem aqui.</p>
+                        <ol aria-label="Histórico de lances" class="move-history" id="move-history">
+                        </ol>
+                    </section>
+                    <details class="card">
+                        <summary>Regras e destaques do tabuleiro</summary>
+                        <p>O contorno destaca a peça selecionada e os destinos possíveis. As últimas casas jogadas ficam realçadas; o rei em xeque recebe um aviso.</p>
+                        <p>Inclui roque, captura en passant, promoção e detecção de xeque-mate e afogamento.</p>
+                        <p>Esta versão encerra automaticamente por material insuficiente, três repetições da posição ou 50 lances de cada lado sem captura ou movimento de peão.</p>
+                    </details>
+                    <a href="about.html">← Voltar para Sobre Mim</a>
+                </aside>
+            </div>
+        </main>
+        <footer class="site-footer">
+            <div class="container">
+                <p>Blog pessoal de Filipe Fogasso Torella — WebLab</p>
+            </div>
+        </footer>
+    </body>
 </html>

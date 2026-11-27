@@ -1,43 +1,10 @@
-:root {
-    color-scheme: light;
-    --color-header: #0f172a;
-    --color-header-text: #f8fafc;
-    --color-header-muted: #cbd5e1;
-    --color-background: #f5f7fa;
-    --color-surface: #ffffff;
-    --color-text: #172b40;
-    --color-muted: #486079;
-    --color-primary: #145ba1;
-    --color-primary-hover: #103f6e;
-    --color-soft: #eaf1f8;
-    --color-border: #d5dde6;
-    --color-focus: #a64500;
-    --shadow-card: 0 4px 16px rgb(15 23 42 / 4%);
-    --font-size-body: 1rem;
-    --font-size-small: .9rem;
-    --font-size-title: clamp(2rem, 4.2vw, 3.5rem);
-    --font-weight-body: 400;
-    --font-weight-heading: 700;
-    --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    --space-1: .5rem;
-    --space-2: 1rem;
-    --space-3: 1.5rem;
-    --space-4: 2rem;
-    --space-5: 3rem;
-    --space-6: 4rem;
-    --radius-small: .5rem;
-    --radius-card: 1rem;
-    --border: 1px solid var(--color-border);
-    --content-width: 70rem;
-    --transition: 160ms ease;
-}
-
 * {
     box-sizing: border-box;
 }
 
 html {
-    scroll-padding-top: var(--space-2);
+    scroll-padding-top: 1rem;
+    color-scheme: light;
 }
 
 body {
@@ -45,18 +12,18 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background: var(--color-background);
-    color: var(--color-text);
-    font-family: var(--font-body);
-    font-size: var(--font-size-body);
-    font-weight: var(--font-weight-body);
+    background-color: #f5f7fa;
+    color: #172b40;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
     line-height: 1.75;
     overflow-wrap: anywhere;
 }
 
 .container {
-    width: calc(100% - 3rem);
-    max-width: var(--content-width);
+    width: 94%;
+    max-width: 70rem;
     margin-left: auto;
     margin-right: auto;
 }
@@ -64,7 +31,8 @@ body {
 main {
     flex: 1;
     min-width: 0;
-    padding-block: var(--space-5) var(--space-6);
+    padding-top: 3rem;
+    padding-bottom: 4rem;
 }
 
 main > :first-child {
@@ -75,60 +43,59 @@ main > p {
     max-width: 75ch;
 }
 
+/* Textos e links */
 h1, h2, h3 {
-    font-weight: var(--font-weight-heading);
+    font-weight: bold;
     line-height: 1.2;
-    text-wrap: balance;
 }
 
 h1 {
     max-width: 24ch;
-    font-size: var(--font-size-title);
-    letter-spacing: -.045em;
-    margin-block: 0 var(--space-3);
+    font-size: 2.5rem;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
 }
 
 h2 {
-    font-size: clamp(1.4rem, 2.6vw, 2rem);
-    letter-spacing: -.025em;
-    margin-block: var(--space-4) var(--space-2);
+    font-size: 1.8rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
 }
 
 h3 {
     font-size: 1.2rem;
-    margin-block: var(--space-3) var(--space-2);
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
 }
 
 p {
-    margin-block: 0 var(--space-3);
+    margin-top: 0;
+    margin-bottom: 1.5rem;
 }
 
 li + li {
-    margin-top: var(--space-1);
+    margin-top: .5rem;
 }
 
 ul, ol {
-    padding-inline-start: 1.5rem;
+    padding-left: 1.5rem;
 }
 
 li::marker {
-    color: var(--color-primary);
-    font-weight: 600;
+    color: #145ba1;
+    font-weight: bold;
 }
 
 a {
-    color: var(--color-primary);
-    text-decoration-thickness: 1px;
-    text-underline-offset: .22em;
-    transition: color var(--transition), background-color var(--transition), border-color var(--transition);
+    color: #145ba1;
 }
 
 a:hover {
-    color: var(--color-primary-hover);
+    color: #103f6e;
 }
 
-:where(a, button, input, textarea, select, [tabindex]):focus-visible {
-    outline: 3px solid var(--color-focus);
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, [tabindex]:focus-visible {
+    outline: 3px solid #a64500;
     outline-offset: 4px;
 }
 
@@ -142,9 +109,9 @@ a:hover {
     left: 1rem;
     z-index: 10;
     padding: .6rem 1rem;
-    background: var(--color-surface);
-    border: var(--border);
-    border-radius: var(--radius-small);
+    background-color: #ffffff;
+    border: 1px solid #d5dde6;
+    border-radius: .5rem;
     transform: translateY(-180%);
 }
 
@@ -153,9 +120,9 @@ a:hover {
 }
 
 .site-header {
-    background: var(--color-header);
-    color: var(--color-header-text);
-    border-bottom: 1px solid var(--color-header);
+    background-color: #0f172a;
+    color: #f8fafc;
+    border-bottom: 1px solid #0f172a;
 }
 
 .header-inner {
@@ -163,15 +130,15 @@ a:hover {
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: var(--space-2) var(--space-4);
-    padding-block: .8rem;
+    gap: 1rem 2rem;
+    padding-top: .8rem;
+    padding-bottom: .8rem;
 }
 
 .brand {
     margin: 0;
     font-size: 1.1rem;
-    font-weight: 750;
-    letter-spacing: -.03em;
+    font-weight: bold;
 }
 
 .site-nav {
@@ -187,32 +154,33 @@ a:hover {
     justify-content: center;
     min-height: 44px;
     padding: .5rem .8rem;
-    border-radius: var(--radius-small);
-    color: var(--color-header-muted);
-    font-size: var(--font-size-small);
-    font-weight: 600;
+    border-radius: .5rem;
+    color: #cbd5e1;
+    font-size: .9rem;
+    font-weight: bold;
     text-decoration: none;
 }
 
 .site-nav a:hover {
-    background: var(--color-soft);
-    color: var(--color-primary-hover);
+    background-color: #eaf1f8;
+    color: #103f6e;
 }
 
 .site-nav a[aria-current="page"] {
-    background: var(--color-soft);
-    color: var(--color-primary-hover);
+    background-color: #eaf1f8;
+    color: #103f6e;
 }
 
 .site-footer {
-    border-top: var(--border);
-    background: var(--color-surface);
-    color: var(--color-muted);
+    border-top: 1px solid #d5dde6;
+    background-color: #ffffff;
+    color: #486079;
     font-size: .9rem;
 }
 
 .site-footer .container {
-    padding-block: var(--space-3);
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
 }
 
 .site-footer p {
@@ -223,102 +191,101 @@ a:hover {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: var(--space-1);
+    gap: .5rem;
     min-height: 44px;
     max-width: 100%;
     padding: .7rem 1.2rem;
-    border: 1px solid var(--color-primary);
-    border-radius: var(--radius-small);
-    background: var(--color-primary);
-    color: white;
+    border: 1px solid #145ba1;
+    border-radius: .5rem;
+    background-color: #145ba1;
+    color: #ffffff;
     font: inherit;
-    font-weight: 600;
+    font-weight: bold;
     line-height: 1.5;
     text-align: center;
     text-decoration: none;
     cursor: pointer;
-    transition: background-color var(--transition), border-color var(--transition);
 }
 
 .button:hover, button:enabled:hover {
-    background: var(--color-primary-hover);
-    border-color: var(--color-primary-hover);
-    color: white;
+    background-color: #103f6e;
+    border-color: #103f6e;
+    color: #ffffff;
 }
 
 button:disabled {
-    background: var(--color-soft);
-    color: var(--color-muted);
-    border-color: var(--color-border);
+    background-color: #eaf1f8;
+    color: #486079;
+    border-color: #d5dde6;
     cursor: not-allowed;
 }
 
-.posts-grid, .recipes-grid, .resume-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--space-3);
+.postagens, .lista-receitas, .secoes-curriculo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
 }
 
-.card, .resume-grid > section, .recipe-main > section {
+.card, .secoes-curriculo > section, .recipe-main > section {
     min-width: 0;
-    background: var(--color-surface);
-    border: var(--border);
-    border-radius: var(--radius-card);
-    box-shadow: var(--shadow-card);
-    padding: var(--space-4);
+    background-color: #ffffff;
+    border: 1px solid #d5dde6;
+    border-radius: 1rem;
+    box-shadow: 0 4px 16px rgb(15 23 42 / 4%);
+    padding: 2rem;
 }
 
-.card > :first-child, .resume-grid > section > :first-child {
+.card > :first-child, .secoes-curriculo > section > :first-child {
     margin-top: 0;
 }
 
-.card > :last-child, .resume-grid > section > :last-child {
+.card > :last-child, .secoes-curriculo > section > :last-child {
     margin-bottom: 0;
 }
 
 .home-main > h1 {
-    margin-top: var(--space-4);
+    margin-top: 2rem;
 }
 
 .home-main > p {
-    color: var(--color-muted);
+    color: #486079;
     font-size: 1.15rem;
 }
 
 .home-main > section {
-    margin-top: var(--space-5);
+    margin-top: 3rem;
 }
 
-.posts-grid {
-    margin-top: var(--space-3);
+.postagens {
+    margin-top: 1.5rem;
 }
 
-.resume-grid {
-    margin-top: var(--space-4);
+.secoes-curriculo {
+    margin-top: 2rem;
 }
 
-.resume-grid > .education {
-    grid-column: 1 / -1;
+.secoes-curriculo > .education {
+    width: 100%;
 }
 
 address {
-    padding: var(--space-3);
-    background: var(--color-soft);
-    border-inline-start: 3px solid var(--color-primary);
-    border-radius: var(--radius-small);
+    padding: 1.5rem;
+    background-color: #eaf1f8;
+    border-left: 3px solid #145ba1;
+    border-radius: .5rem;
     font-style: normal;
 }
 
 address + p {
-    color: var(--color-muted);
-    margin-top: var(--space-2);
+    color: #486079;
+    margin-top: 1rem;
 }
 
 .table-scroll {
     max-width: 100%;
     overflow-x: auto;
-    border: var(--border);
-    border-radius: var(--radius-small);
+    border: 1px solid #d5dde6;
+    border-radius: .5rem;
 }
 
 .table-scroll:focus-visible {
@@ -332,45 +299,47 @@ table {
 }
 
 caption {
-    padding: var(--space-2);
-    color: var(--color-muted);
+    padding: 1rem;
+    color: #486079;
     text-align: left;
 }
 
 th, td {
-    padding: var(--space-2);
+    padding: 1rem;
     text-align: left;
     vertical-align: top;
-    border-top: var(--border);
+    border-top: 1px solid #d5dde6;
 }
 
 thead th {
-    background: var(--color-soft);
+    background-color: #eaf1f8;
 }
 
 tbody th {
-    font-weight: 650;
+    font-weight: bold;
 }
 
 form {
     max-width: 52rem;
-    display: grid;
-    gap: var(--space-3);
-    margin-top: var(--space-4);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2rem;
 }
 
 fieldset {
     min-width: 0;
     margin: 0;
-    padding: var(--space-3);
-    border: var(--border);
-    border-radius: var(--radius-card);
-    background: var(--color-surface);
+    padding: 1.5rem;
+    border: 1px solid #d5dde6;
+    border-radius: 1rem;
+    background-color: #ffffff;
 }
 
 legend {
-    padding-inline: .5rem;
-    font-weight: 700;
+    padding-left: .5rem;
+    padding-right: .5rem;
+    font-weight: bold;
 }
 
 fieldset p:last-child, form > p:last-child {
@@ -380,24 +349,23 @@ fieldset p:last-child, form > p:last-child {
 label {
     display: inline-block;
     margin-bottom: .4rem;
-    font-weight: 600;
+    font-weight: bold;
 }
 
 input, textarea, select {
     width: 100%;
     min-width: 0;
     padding: .8rem 1rem;
-    border: var(--border);
-    border-radius: var(--radius-small);
-    background: var(--color-surface);
-    color: var(--color-text);
+    border: 1px solid #d5dde6;
+    border-radius: .5rem;
+    background-color: #ffffff;
+    color: #172b40;
     font: inherit;
     line-height: 1.5;
-    transition: border-color var(--transition);
 }
 
 input:hover, textarea:hover, select:hover {
-    border-color: var(--color-muted);
+    border-color: #486079;
 }
 
 textarea {
@@ -409,78 +377,68 @@ img {
     display: block;
     max-width: 100%;
     height: auto;
-    border-radius: var(--radius-small);
+    border-radius: .5rem;
 }
 
 figure {
     min-width: 0;
-    margin: var(--space-3) 0;
+    margin: 1.5rem 0;
 }
 
 figure img {
     width: 100%;
     aspect-ratio: 3 / 2;
     object-fit: cover;
-    background: var(--color-soft);
+    background-color: #eaf1f8;
 }
 
-figcaption {
-    margin-top: var(--space-1);
-    color: var(--color-muted);
-    font-size: .85rem;
-}
-
-.recipes-grid {
+.lista-receitas {
     padding-left: 1.5rem;
-    margin-top: var(--space-4);
-    align-items: start;
+    margin-top: 2rem;
+    align-items: flex-start;
 }
 
-.recipes-grid > li {
+.lista-receitas > li {
     min-width: 0;
     margin: 0;
     padding-left: .25rem;
 }
 
-.recipes-grid article h2 {
+.lista-receitas article h2 {
     font-size: 1.6rem;
 }
 
-.photo-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0 var(--space-3);
-    margin-top: var(--space-4);
+.fotos-receita {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.5rem;
+    margin-top: 2rem;
 }
 
-.photo-grid > h2 {
-    grid-column: 1 / -1;
+.fotos-receita > h2 {
+    width: 100%;
     margin-top: 0;
-}
-
-.recipe-main > ul, .recipe-main > ol {
-    max-width: 80ch;
 }
 
 mark {
     padding: .1rem .3rem;
-    background: #f8e7b0;
-    color: var(--color-text);
+    background-color: #f8e7b0;
+    color: #172b40;
     border-radius: .2rem;
 }
 
 q {
-    color: var(--color-primary-hover);
+    color: #103f6e;
     font-size: 1.15rem;
-    font-weight: 600;
+    font-weight: bold;
 }
 
 .profile-heading {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--space-3);
-    margin-bottom: var(--space-4);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
 }
 
 .profile-heading h1 {
@@ -493,7 +451,7 @@ q {
     object-fit: cover;
     border-radius: 50%;
     flex-shrink: 0;
-    border: 4px solid var(--color-surface);
+    border: 4px solid #ffffff;
 }
 
 .about-main {
@@ -501,16 +459,330 @@ q {
 }
 
 .about-main > ul {
-    padding: var(--space-3) var(--space-4);
-    background: var(--color-surface);
-    border: var(--border);
-    border-radius: var(--radius-card);
+    padding: 1.5rem 2rem;
+    background-color: #ffffff;
+    border: 1px solid #d5dde6;
+    border-radius: 1rem;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-        transition: none !important;
-        animation: none !important;
-        scroll-behavior: auto !important;
-    }
+.intro {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 48rem;
+}
+
+.eyebrow {
+    font-size: .9rem;
+    font-weight: bold;
+    color: #486079;
+}
+
+.back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin: .5rem 1rem;
+}
+
+.projetos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.project {
+    min-width: 0;
+    background-color: #ffffff;
+    border: 1px solid #d5dde6;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    overflow-wrap: anywhere;
+    width: 31%;
+}
+
+.project h3 {
+    margin: 0 0 1rem;
+}
+
+.project p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.project .meta {
+    font-size: .85rem;
+    color: #486079;
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+.project a {
+    font-weight: bold;
+}
+
+#status {
+    color: #486079;
+}
+
+.postagens > article, .lista-receitas > li, .secoes-curriculo > section, .fotos-receita > figure {
+    width: 48%;
+}
+
+html[data-font-size="90"] {
+    font-size: 90%;
+}
+
+html[data-font-size="100"] {
+    font-size: 100%;
+}
+
+html[data-font-size="110"] {
+    font-size: 110%;
+}
+
+html[data-font-size="120"] {
+    font-size: 120%;
+}
+
+html[data-font-size="130"] {
+    font-size: 130%;
+}
+
+.preference-tools {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .75rem 1.5rem;
+    padding-top: .35rem;
+    padding-bottom: .6rem;
+}
+
+.preference-tools-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .5rem;
+}
+
+.preference-tools button {
+    min-height: 44px;
+    padding: .45rem .75rem;
+    border-color: #cbd5e1;
+    background-color: transparent;
+    color: #f8fafc;
+    font-size: .9rem;
+}
+
+.preference-tools button:enabled:hover {
+    background-color: #eaf1f8;
+    color: #172b40;
+    border-color: #eaf1f8;
+}
+
+.preference-tools button:disabled {
+    background-color: transparent;
+    color: #cbd5e1;
+    border-style: dashed;
+    border-color: #cbd5e1;
+}
+
+.preference-label, .font-current {
+    color: #cbd5e1;
+    font-size: .85rem;
+}
+
+.preference-tools p {
+    margin: 0;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+.contact-main .field-error {
+    display: block;
+    margin-top: .4rem;
+    color: #a32121;
+    font-size: .9rem;
+}
+
+.contact-main .field-error:empty {
+    display: none;
+}
+
+.contact-main .field-invalid {
+    border: 2px solid #a32121;
+}
+
+.contact-main .form-feedback {
+    margin: 0;
+    padding: 1rem;
+    border: 1px solid #d5dde6;
+    border-left: 4px solid #a32121;
+    border-radius: .5rem;
+    background-color: #ffffff;
+}
+
+.contact-main .form-feedback:empty {
+    display: none;
+}
+
+.contact-main .form-feedback.form-success {
+    border-color: #19633b;
+    color: #19633b;
+    background-color: #e9f6ee;
+}
+
+html.tema-escuro {
+    color-scheme: dark;
+}
+
+html.tema-escuro body {
+    background-color: #0f172a;
+    color: #e5edf7;
+}
+
+html.tema-escuro li::marker, html.tema-escuro a {
+    color: #8bc4ff;
+}
+
+html.tema-escuro a:hover, html.tema-escuro q {
+    color: #b5daff;
+}
+
+html.tema-escuro a:focus-visible, html.tema-escuro button:focus-visible, html.tema-escuro input:focus-visible, html.tema-escuro textarea:focus-visible, html.tema-escuro select:focus-visible, html.tema-escuro [tabindex]:focus-visible {
+    outline: 3px solid #f6be70;
+}
+
+html.tema-escuro .skip-link, html.tema-escuro .card, html.tema-escuro .secoes-curriculo > section, html.tema-escuro .recipe-main > section, html.tema-escuro .about-main > ul, html.tema-escuro .project {
+    background-color: #17243a;
+    border: 1px solid #52647d;
+}
+
+html.tema-escuro .site-header {
+    background-color: #0b1220;
+    border-bottom: 1px solid #0b1220;
+}
+
+html.tema-escuro .site-nav a:hover, html.tema-escuro .site-nav a[aria-current="page"] {
+    background-color: #22344e;
+    color: #b5daff;
+}
+
+html.tema-escuro .site-footer {
+    border-top: 1px solid #52647d;
+    background-color: #17243a;
+    color: #b4c4d9;
+}
+
+html.tema-escuro .button, html.tema-escuro button {
+    border: 1px solid #8bc4ff;
+    background-color: #8bc4ff;
+    color: #0f172a;
+}
+
+html.tema-escuro .button:hover, html.tema-escuro button:enabled:hover {
+    background-color: #b5daff;
+    border-color: #b5daff;
+    color: #0f172a;
+}
+
+html.tema-escuro button:disabled {
+    background-color: #22344e;
+    color: #b4c4d9;
+    border-color: #52647d;
+}
+
+html.tema-escuro .home-main > p, html.tema-escuro address + p, html.tema-escuro caption, html.tema-escuro .eyebrow, html.tema-escuro .project .meta, html.tema-escuro #status {
+    color: #b4c4d9;
+}
+
+html.tema-escuro address {
+    background-color: #22344e;
+    border-left: 3px solid #8bc4ff;
+}
+
+html.tema-escuro .table-scroll {
+    border: 1px solid #52647d;
+}
+
+html.tema-escuro th, html.tema-escuro td {
+    border-top: 1px solid #52647d;
+}
+
+html.tema-escuro thead th, html.tema-escuro figure img {
+    background-color: #22344e;
+}
+
+html.tema-escuro fieldset {
+    border: 1px solid #52647d;
+    background-color: #17243a;
+}
+
+html.tema-escuro input, html.tema-escuro textarea, html.tema-escuro select {
+    border: 1px solid #52647d;
+    background-color: #17243a;
+    color: #e5edf7;
+}
+
+html.tema-escuro input:hover, html.tema-escuro textarea:hover, html.tema-escuro select:hover {
+    border-color: #b4c4d9;
+}
+
+html.tema-escuro mark {
+    color: #e5edf7;
+    background-color: #594719;
+}
+
+html.tema-escuro .profile-photo {
+    border: 4px solid #17243a;
+}
+
+html.tema-escuro .preference-tools button:enabled:hover {
+    background-color: #22344e;
+    color: #e5edf7;
+    border-color: #22344e;
+}
+
+html.tema-escuro .contact-main .field-error {
+    color: #ffb4b4;
+}
+
+html.tema-escuro .contact-main .field-invalid {
+    border: 2px solid #ffb4b4;
+}
+
+html.tema-escuro .contact-main .form-feedback {
+    border: 1px solid #52647d;
+    border-left: 4px solid #ffb4b4;
+    background-color: #17243a;
+}
+
+html.tema-escuro .contact-main .form-feedback.form-success {
+    border-color: #a0e6b8;
+    color: #a0e6b8;
+    background-color: #163729;
+}
+
+html.tema-escuro .site-nav a {
+    color: #cbd5e1;
+}
+
+html.tema-escuro .preference-tools button {
+    background-color: transparent;
+    color: #f8fafc;
+    border-color: #cbd5e1;
 }

@@ -1,12 +1,10 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
     <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
         <title>Mousse de Maracujá | Blog do Filipe</title>
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/responsive.css">
-        <link rel="stylesheet" href="css/interactivity.css">
+        <link href="css/style.css" rel="stylesheet">
         <script src="js/script.js"></script>
     </head>
     <body>
@@ -14,7 +12,7 @@
         <header class="site-header">
             <div class="container header-inner">
                 <p class="brand">Blog do Filipe</p>
-                <nav class="site-nav" aria-label="Navegação principal">
+                <nav aria-label="Navegação principal" class="site-nav">
                     <a href="index.html">Home</a>
                     <a href="about.html">Sobre Mim</a>
                     <a href="curriculum.html">Currículo</a>
@@ -24,30 +22,34 @@
                 </nav>
             </div>
             <div class="container preference-tools" data-preferences hidden>
-                <div class="preference-tools-group" role="group" aria-label="Tema da página">
-                    <button type="button" id="theme-toggle" aria-pressed="false">Tema: claro</button>
+                <div aria-label="Tema da página" class="preference-tools-group" role="group">
+                    <button aria-pressed="false" id="theme-toggle" type="button">Tema: claro</button>
                 </div>
-                <div class="preference-tools-group" role="group" aria-label="Tamanho da fonte">
+                <div aria-label="Tamanho da fonte" class="preference-tools-group" role="group">
                     <span class="preference-label">Leitura</span>
-                    <button type="button" id="font-decrease" aria-label="Diminuir tamanho da fonte">A−</button>
-                    <button type="button" id="font-reset" aria-label="Restaurar tamanho original da fonte">A</button>
-                    <button type="button" id="font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
-                    <span id="font-current" class="font-current">Fonte: 100%</span>
+                    <button aria-label="Diminuir tamanho da fonte" id="font-decrease" type="button">A−</button>
+                    <button aria-label="Restaurar tamanho original da fonte" id="font-reset" type="button">A</button>
+                    <button aria-label="Aumentar tamanho da fonte" id="font-increase" type="button">A+</button>
+                    <span class="font-current" id="font-current">Fonte: 100%</span>
                 </div>
-                <p id="preferences-status" class="visually-hidden" role="status" aria-live="polite"></p>
+                <p aria-live="polite" class="visually-hidden" id="preferences-status" role="status"></p>
             </div>
         </header>
-        <main id="conteudo" class="container recipe-main">
+        <main class="container recipe-main" id="conteudo">
             <h1>Mousse de Maracujá</h1>
             <i>WebLab - 2026/2</i>
-            <p>Uma sobremesa deliciosa e <mark>fácil</mark> de fazer.</p>
-            <section class="photo-grid" aria-labelledby="fotos-mousse">
+            <p>
+                Uma sobremesa deliciosa e
+                <mark>fácil</mark>
+                de fazer.
+            </p>
+            <section aria-labelledby="fotos-mousse" class="fotos-receita">
                 <h2 id="fotos-mousse">Imagens da mousse de maracujá</h2>
                 <figure>
-                    <img src="assets/receitas/mousse.jpg" alt="Mousse de maracujá pronta para servir" width="480" loading="lazy">
+                    <img alt="Mousse de maracujá pronta para servir" loading="lazy" src="assets/receitas/mousse.jpg" width="480">
                 </figure>
                 <figure>
-                    <img src="assets/receitas/mousse-tacas.jpg" alt="Taças de mousse de maracujá com cobertura de polpa e sementes" width="480" loading="lazy">
+                    <img alt="Taças de mousse de maracujá com cobertura de polpa e sementes" loading="lazy" src="assets/receitas/mousse-tacas.jpg" width="480">
                 </figure>
             </section>
             <section aria-labelledby="ingredientes-mousse">
@@ -63,7 +65,10 @@
                 <h2 id="preparo-mousse">Modo de preparo</h2>
                 <ol>
                     <li>Em um liquidificador, bata o leite condensado, o creme de leite e o suco de maracujá até obter uma mistura homogênea.</li>
-                    <li>Se estiver muito densa, adicione mais água e bata por mais <strong>alguns segundos.</strong></li>
+                    <li>
+                        Se estiver muito densa, adicione mais água e bata por mais
+                        <strong>alguns segundos.</strong>
+                    </li>
                     <li>Despeje a mousse em taças individuais e leve à geladeira por cerca de 4 horas ou até que esteja firme.</li>
                     <li>Sirva gelado e bom apetite!</li>
                 </ol>
